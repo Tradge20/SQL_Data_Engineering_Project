@@ -16,4 +16,4 @@ _Italic Text_
 2. number 2
 
 [Link Text](http://google.com)  
-![Alt Text](1_EDA\images\1_1_Project1_EDA.png)
+![Alt Text](../1_EDA\images\1_1_Project1_EDA.png)
